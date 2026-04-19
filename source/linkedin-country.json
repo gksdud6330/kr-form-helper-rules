@@ -1,0 +1,10 @@
+{
+  "id": "linkedin-country",
+  "origin": "https://www.linkedin.com",
+  "selector": "select[name='country'], select#country",
+  "fieldType": "country",
+  "valueOverride": "KR",
+  "priority": 100,
+  "disable": false,
+  "notes": "Bootstrapped from the existing private seed rule for https://www.linkedin.com."
+}

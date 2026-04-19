@@ -1,0 +1,10 @@
+{
+  "id": "airbnb-country",
+  "origin": "https://www.airbnb.com",
+  "selector": "select[name='country'], select[id*='country']",
+  "fieldType": "country",
+  "valueOverride": "KR",
+  "priority": 95,
+  "disable": false,
+  "notes": "Bootstrapped from the existing private seed rule for https://www.airbnb.com."
+}

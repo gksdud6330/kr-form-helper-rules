@@ -1,0 +1,10 @@
+{
+  "id": "stripe-country",
+  "origin": "https://checkout.stripe.com",
+  "selector": "select[name='country'], select[data-elements-stable-field-name='country']",
+  "fieldType": "country",
+  "valueOverride": "KR",
+  "priority": 100,
+  "disable": false,
+  "notes": "Bootstrapped from the existing private seed rule for https://checkout.stripe.com."
+}

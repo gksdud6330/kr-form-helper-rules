@@ -1,0 +1,10 @@
+{
+  "name": "kr-form-helper-rules",
+  "description": "Community-maintained rule registry for KR Form Helper",
+  "private": false,
+  "type": "module",
+  "scripts": {
+    "validate": "node scripts/validate-rules.mjs",
+    "build": "node scripts/build-rules.mjs"
+  }
+}

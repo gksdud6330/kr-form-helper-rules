@@ -1,0 +1,10 @@
+{
+  "id": "shopify-country",
+  "origin": "https://accounts.shopify.com",
+  "selector": "select[name='country'], select[id*='country']",
+  "fieldType": "country",
+  "valueOverride": "KR",
+  "priority": 90,
+  "disable": false,
+  "notes": "Bootstrapped from the existing private seed rule for https://accounts.shopify.com."
+}

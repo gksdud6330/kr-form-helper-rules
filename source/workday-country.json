@@ -1,0 +1,10 @@
+{
+  "id": "workday-country",
+  "origin": "https://wd1.myworkdaysite.com",
+  "selector": "select[name='country'], select[id*='Country']",
+  "fieldType": "country",
+  "valueOverride": "KOR",
+  "priority": 100,
+  "disable": false,
+  "notes": "Bootstrapped from the existing private seed rule for https://wd1.myworkdaysite.com."
+}

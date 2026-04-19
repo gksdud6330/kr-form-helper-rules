@@ -1,0 +1,10 @@
+{
+  "id": "greenhouse-country",
+  "origin": "https://boards.greenhouse.io",
+  "selector": "select[name='job_application[country]'], select#country",
+  "fieldType": "country",
+  "valueOverride": "KR",
+  "priority": 100,
+  "disable": false,
+  "notes": "Bootstrapped from the existing private seed rule for https://boards.greenhouse.io."
+}

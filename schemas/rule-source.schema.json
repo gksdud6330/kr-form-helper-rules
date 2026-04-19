@@ -1,0 +1,62 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://kr-form-helper.dev/schemas/rule-source.schema.json",
+  "title": "KR Form Helper Rule Source",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "origin",
+    "selector",
+    "fieldType"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "minLength": 3,
+      "maxLength": 100,
+      "pattern": "^[a-z0-9-]+$"
+    },
+    "origin": {
+      "type": "string",
+      "format": "uri",
+      "pattern": "^https://"
+    },
+    "selector": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 500
+    },
+    "fieldType": {
+      "type": "string",
+      "enum": [
+        "country",
+        "nationality",
+        "citizenship",
+        "residence"
+      ]
+    },
+    "valueOverride": {
+      "type": [
+        "string",
+        "null"
+      ],
+      "minLength": 1,
+      "maxLength": 50
+    },
+    "priority": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 999,
+      "default": 50
+    },
+    "disable": {
+      "type": "boolean",
+      "default": false
+    },
+    "notes": {
+      "type": "string",
+      "maxLength": 300
+    }
+  }
+}

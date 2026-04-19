@@ -1,0 +1,10 @@
+{
+  "id": "ashby-country",
+  "origin": "https://jobs.ashbyhq.com",
+  "selector": "select[name='country'], select[id*='country']",
+  "fieldType": "country",
+  "valueOverride": "KR",
+  "priority": 100,
+  "disable": false,
+  "notes": "Bootstrapped from the existing private seed rule for https://jobs.ashbyhq.com."
+}

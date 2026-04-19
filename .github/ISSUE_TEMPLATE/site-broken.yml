@@ -1,0 +1,51 @@
+name: Site broken
+about: Report a site where KR Form Helper does not fill South Korea correctly
+body:
+  - type: input
+    id: origin
+    attributes:
+      label: Site origin
+      placeholder: https://example.com
+    validations:
+      required: true
+  - type: input
+    id: path
+    attributes:
+      label: Page path only
+      placeholder: /jobs/apply
+  - type: dropdown
+    id: field_type
+    attributes:
+      label: Target field type
+      options:
+        - country
+        - nationality
+        - citizenship
+        - residence
+        - unknown
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected behavior
+      placeholder: Should select South Korea automatically
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual behavior
+      placeholder: Nothing happened / wrong option selected / etc.
+    validations:
+      required: true
+  - type: input
+    id: option_value
+    attributes:
+      label: If visible, what is the South Korea option value?
+      placeholder: KR / KOR / Korea, Republic of
+  - type: textarea
+    id: privacy
+    attributes:
+      label: Privacy check
+      value: I removed personal data, account info, and sensitive screenshots.
+    validations:
+      required: true

@@ -1,0 +1,10 @@
+{
+  "id": "github-country",
+  "origin": "https://github.com",
+  "selector": "select[name='user[profile_country]'], select#profile_country",
+  "fieldType": "country",
+  "valueOverride": "KR",
+  "priority": 100,
+  "disable": false,
+  "notes": "Bootstrapped from the existing private seed rule for https://github.com."
+}
